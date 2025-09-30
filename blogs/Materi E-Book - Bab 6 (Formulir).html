@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sistem E-Book RPL Ujian Praktek PWPB - Bab 6 (Formulir)</title>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.50)), url("Library 2.png");
+            background-attachment: fixed;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        strong {
+            background-color: silver;
+            color: black;
+        }
+
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+        }
+
+        .texta {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+        button {
+            background-color: black;
+            padding: 5px;
+            border: none;
+            border-radius: 5px;
+        }
+     </style>
+</head>
+
+<body>
+    <center><h1 style="font-family: Arial, Helvetica, sans-serif; color: black;">Bab 6 (Formulir)</h1></center>
+
+    <br>
+
+    <h2><p>A. Cara Membuat Formulir di HTML</p></h2>
+
+    <br>
+
+    <p><b>Form di HTML dapat kita buat dengan tag <code><strong>&lt;form&gt;</strong></code>.</b></p>
+
+    <p><b>Tag ini memiliki beberapa atribut yang harus diberikan, seperti :</b></p>
+
+    <p><b>1. <code><strong>&lt;action&gt;</strong></code> untuk menentukan aksi yang akan dilakukan saat data dikirim;</b></p>
+    <p><b>2. <code><strong>&lt;method&gt;</strong></code> metode pengiriman data.</b></p>
+
+    <p><b>Contoh :</b></p>
+
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b><code><strong>&lt;form action="proses.php" method="GET"&gt;</strong></code></b><br>
+                <!-- form field di sini -->
+                <b>&lt;!-- form field di sini --&gt;</b><br>
+                <b><code><strong>&lt;/form&gt;</strong></code></b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Untuk atribut <code><strong>action</strong></code>, kita dapat mengisinya dengan halaman URL dari</b></p>
+    <p><b><i>endpoint</i> yang akan memproses form.</b></p>
+
+    <p><b>Secara sederhana, <u>pada contoh di atas</u> kita akan menyuruh file</b></p>
+    <p><b><code><strong>proses.php</strong></code> untuk memproses data form.</b></p>
+
+    <p><b>Ini nanti akan kita pelajari pada PHP.</b></p>
+
+    <p><b>Kode HTML di atas, tidak akan menghasilkan apa-apa.</b></p>
+
+    <p><b>Karena kita belum membuat field-nya.</b></p>
+
+    <br>
+
+    <h2><p>B. Apa itu Field?</p></h2>
+
+    <br>
+
+    <p><b>Field adalah ruas yang dapat diisi dengan data.</b></p>
+
+    <p><b>Contoh field :</b></p>
+    
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b><code><strong>&lt;input type=&quot;text&quot; name=&quot;info&quot; /&gt;</strong></code></b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Field memiliki beberapa atribut yang harus diberikan :</b></p>
+
+    <p><b>1. <code><strong>type</strong></code> merupakan type dari field.</b></p>
+    <p><b>2. <code><strong>name</strong></code> merupakan nama dari field yang akan menjadi kunci dan variabel</b></p>
+    <p><b>di dalam program.</b></p>
+
+    <br>
+
+    <h2><p>C. Latihan: Membuat Form Login</p></h2>
+
+    <br>
+
+    <p><b>Sebagai latihan, mari kita buat form login.</b></p>
+
+    <p><b>Pada form login, terdapat beberapa field dan elemen :</b></p>
+
+    <p><b>1. Field untuk input username atau email;</b></p>
+    <p><b>2. Field untuk input password;</b></p>
+    <p><b>3. Checkbox untuk remember me;</b></p>
+    <p><b>4. Tombol untuk login.</b></p>
+
+    <p><b>Berikut ini kodenya :</b></p>
+
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b>
+                    <code>
+                        <strong>
+                            &lt;!DOCTYPE html&gt;<br>
+                            &lt;html&gt;<br>
+                            &lt;head&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;title&gt;Form Login&lt;/title&gt;<br>
+                            &lt;/head&gt;<br>
+                            &lt;body&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;form action=&quot;login.php&quot; method=&quot;POST&quot;&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;legend&gt;Login&lt;/legend&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Username:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;text&quot; name=&quot;username&quot; placeholder=&quot;username...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Password:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;password&quot; name=&quot;password&quot; placeholder=&quot;password...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; value=&quot;remember&quot; /&gt; Remember me&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;submit&quot; name=&quot;submit&quot; value=&quot;Login&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;/form&gt;<br>
+                            &lt;/body&gt;<br>
+                            &lt;/html&gt;
+                        </strong>
+                    </code>
+                </b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Hasilnya :</b></p>
+
+        <form action="login.php" method="POST">
+            <fieldset>
+            <legend>Login</legend>
+            <p>
+                <label>Username:</label>
+                <input type="text" name="username" placeholder="username..." />
+            </p>
+            <p>
+                <label>Password:</label>
+                <input type="password" name="password" placeholder="password..." />
+            </p>
+            <p>
+                <label><input type="checkbox" name="remember" value="remember" /> Remember me</label>
+            </p>
+            <p>
+                <input type="submit" name="submit" value="Login" />
+            </p>
+            </fieldset>
+        </form>
+
+    <p><b>Sekarang perhatikan!</b></p>
+
+    <p><b>Pada kode di atas, kita membuat empat buah field :</b></p>
+
+    <p><b>1. input <code><strong>username</strong></code> dengan tipe <code><strong>text</strong></code>;</b></p>
+    <p><b>2. input <code><strong>password</strong></code> dengan tipe <code><strong>password</strong></code>;</b></p>
+    <p><b>3. input <code><strong>remember</strong></code> dengan tipe <code><strong>checkbox</strong></code>;</b></p>
+    <p><b>4. input <code><strong>submit</strong></code> dengan tipe <code><strong>submit</strong></code>;</b></p>
+
+    <p><b>Lalu keempat field ini dibungkus ke dalam tag <code><strong>&lt;fieldset&gt;</strong></code>.</b></p>
+
+    <p><b>Nanti tag <code><strong>&lt;fieldset&gt;</strong></code> ini akan membuat sebuah garis.</b></p>
+
+    <p><b>Di dalam tag <code><strong>&lt;fieldset&gt;</strong></code>, kita membuat tag <code><strong>&lt;legend&gt;</strong></code> untuk memberikan</b></p>
+    <p><b>teks pada <i>fieldset</i>.</b></p>
+
+    <p><b>Lalu, perhatikan juga atribut yang digunakan pada setiap field.</b></p>
+
+    <p><b>1. Atribut <code><strong>placeholder</strong></code> untuk menampilkan teks sementara <i>(placeholder)</i>;</b></p>
+    <p><b>2. Atribut <code><strong>value</strong></code> untuk memberikan nilai default pada field.</b></p>
+
+    <p><b>Setiap field kita bungkus dalam tag <code><strong>&lt;p&gt;</strong></code> agar terlihat rapi dan juga kita</b></p>
+    <p><b>berikan sebuah label dengan tag <code><strong>&lt;label&gt;</strong></code>.</b></p>
+
+    <br>
+
+    <h2><p>D. Latihan: Membuat Form Contact</p></h2>
+
+    <br>
+
+    <p><b>Latihan selanjutnya, kita akan membuat form contact. Form ini berfungsi</b></p>
+    <p><b>untuk menghubungi atau kontak admin.</b></p>
+
+    <p><b>Silahkan ikuti kode berikut :</b></p>
+
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b>
+                    <code>
+                        <strong>
+                            &lt;!DOCTYPE html&gt;<br>
+                            &lt;html&gt;<br>
+                            &lt;head&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;title&gt;Contact Us&lt;/title&gt;<br>
+                            &lt;/head&gt;<br>
+                            &lt;body&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;form action=&quot;contact.php&quot; method=&quot;POST&quot;&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;legend&gt;Contact&lt;/legend&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Name:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;text&quot; name=&quot;name&quot; placeholder=&quot;your name...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Subject:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;text&quot; name=&quot;subject&quot; placeholder=&quot;subject...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Email:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;your email...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;submit&quot; name=&quot;submit&quot; value=&quot;Send&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;/form&gt;<br>
+                            &lt;/body&gt;<br>
+                            &lt;/html&gt;<br>
+                        </strong>
+                    </code>
+                </b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Hasilnya :</b></p>
+
+    <form action="contact.php" method="POST">
+        <fieldset>
+        <legend>Contact</legend>
+        <p>
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="your name..." />
+        </p>
+        <p>
+            <label>Subject:</label>
+            <input type="text" name="subject" placeholder="subject..." />
+        </p>
+        <p>
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="your email..." />
+        </p>
+        <p>
+            <input type="submit" name="submit" value="Send" />
+        </p>
+        </fieldset>
+    </form>
+
+    <p><b>Pada contoh di atas, kita memberikan <code><strong>type="email"</strong></code> untuk field <code><strong>email</strong></code>, agar</b></p>
+
+    <p><b>field ini harus diisi dengan email saja.</b></p>
+
+    <p><b>Coba saja isi dengan yang lain, lalu klik <u>Send</u> maka akan muncul pesan</b></p>
+    <p><b>peringatan.</b></p>
+
+    <br>
+
+    <h2><p>E. Latihan: Membuat Form Contact</p></h2>
+
+    <br>
+
+    <p><b>Semakin banyak latihan, semakin bagus.</b></p>
+
+    <p><b>Berikutnya kita akan coba membuat form registrasi.</b></p>
+
+    <p><b>Form ini berisi field untuk :</b></p>
+
+    <p><b>1. Input nama lengkap;</b></p>
+    <p><b>2. Input username;</b></p>
+    <p><b>3. Input email;</b></p>
+    <p><b>4. Input password;</b></p>
+    <p><b>5. Input jenis kelamin;</b></p>
+    <p><b>6. Input Agama;</b></p>
+    <p><b>7. Input Biografi.</b></p>
+    <p><b>8. dsb.</b></p>
+
+    <p><b>Mari kita buat...</b></p>
+
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b>
+                    <code>
+                        <strong>
+                            &lt;!DOCTYPE html&gt;<br>
+                            &lt;html&gt;<br>
+                            &lt;head&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;title&gt;Registrasi&lt;/title&gt;<br>
+                            &lt;/head&gt;<br>
+                            &lt;body&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;form action=&quot;contact.php&quot; method=&quot;POST&quot;&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;legend&gt;Registrasi&lt;/legend&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Nama:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;text&quot; name=&quot;nama&quot; placeholder=&quot;Nama lengkap...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Username:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;text&quot; name=&quot;username&quot; placeholder=&quot;Username...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Email:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;Your email...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Password:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;password&quot; name=&quot;password&quot; placeholder=&quot;Passowrd...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Jenis kelamin:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;jenis_kelamin&quot; value=&quot;laki-laki&quot; /&gt; Laki-laki&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;jenis_kelamin&quot; value=&quot;perempuan&quot; /&gt; Perempuan&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Agama:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;select name=&quot;agama&quot;&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;option value=&quot;islam&quot;&gt;Islam&lt;/option&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;option value=&quot;kristen&quot;&gt;Kristen&lt;/option&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;option value=&quot;hindu&quot;&gt;Hindu&lt;/option&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;option value=&quot;budha&quot;&gt;Budha&lt;/option&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/select&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Biografi:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;textarea name=&quot;biografi&quot;&gt;&lt;/textarea&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;submit&quot; name=&quot;submit&quot; value=&quot;Daftar&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;/form&gt;<br>
+                            &lt;/body&gt;<br>
+                            &lt;/html&gt;<br>
+                        </strong>
+                    </code>
+                </b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Hasilnya :</b></p>
+
+    <form action="contact.php" method="POST">
+        <fieldset>
+        <legend>Registrasi</legend>
+        <p>
+            <label>Nama:</label>
+            <input type="text" name="nama" placeholder="Nama lengkap..." />
+        </p>
+        <p>
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="Username..." />
+        </p>
+        <p>
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Your email..." />
+        </p>
+        <p>
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Password..." />
+        </p>
+        <p>
+            <label>Jenis kelamin:</label>
+            <label><input type="radio" name="jenis_kelamin" value="laki-laki" /> Laki-laki</label>
+            <label><input type="radio" name="jenis_kelamin" value="perempuan" /> Perempuan</label>
+        </p>
+        <p>
+            <label>Agama:</label>
+            <select name="agama">
+                <option value="islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="hindu">Hindu</option>
+                <option value="budha">Budha</option>
+            </select>
+        </p>
+        <p>
+            <label>Biografi:</label>
+            <textarea name="biografi"></textarea>
+        </p>
+        <p>
+            <input type="submit" name="submit" value="Daftar" />
+        </p>
+        </fieldset>
+    </form>
+
+    <p><b>Apa saja field baru yang ada di form tersebut?</b></p>
+
+    <p><b>1. Field <code><strong>radio</strong></code>;</b></p>
+    <p><b>2. Field <code><strong>&lt;select&gt;&lt;option&gt;</strong></code>;</b></p>
+    <p><b>3. Field <code><strong>&lt;textarea&gt;</strong></code>.</b></p>
+
+    <p><b>Apa bedanya <code><strong>radio</strong></code> dengan <code><strong>checkbox</strong></code>?</b></p>
+
+    <p><b>Jika kita ingin agar pengunjung memilih salah satu, maka kita gunakan</b></p>
+
+    <p><b><code><strong>radio</strong></code>.</b></p>
+
+    <p><b>Tapi kalau kita ingin pengunjung memilih lebih dari satu, maka kita</b></p>
+
+    <p><b>gunakan<code><strong>checkbox</strong></code>.</b></p>
+
+    <p><b>Lalu untuk <code><strong>&lt;select&gt;&lt;option&gt;</strong></code>, sifatnya sama seperti &lt;radio&gt;. Cuma dia</b></p>
+
+    <p><b>bentuknya berbeda.</b></p>
+
+    <p><b>Lalu untuk menginputkan teks yang panjang, kita gunakan tag <code><strong>&lt;textarea&gt;</strong></code>.</b></p>
+
+    <br>
+
+    <h2><p>F. Latihan: Membuat Form Tingkat Lanjut</p></h2>
+
+    <br>
+
+    <p><b>Field-field di atas merupakan jenis field yang sering digunakan dalam</b></p>
+        
+    <p><b>pembuatan form.</b></p>
+
+    <p><b>Masih ada jenis field lagi yang belum kita coba, seperti <code><strong>meter</strong></code>, <code><strong>color</strong></code>, <code><strong>url</strong></code>,</b></p>
+        
+    <p><b><code><strong>number</strong></code>, <code><strong>date</strong></code>, <code><strong>datetime</strong></code>, dsb.</b></p>
+
+    <p><b>Mari kita coba beberapa :</b></p>
+
+    <table border="1" cellpadding="10" style="border-radius: 10px; background-color: black; border-color: black;">
+        <tr>
+            <td style="font-family: Arial, Helvetica, sans-serif; color: white;">
+                <b>
+                    <code>
+                        <strong>
+                            &lt;!DOCTYPE html&gt;<br>
+                            &lt;html&gt;<br>
+                            &lt;head&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;title&gt;Form HTML&lt;/title&gt;<br>
+                            &lt;/head&gt;<br>
+                            &lt;body&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;form action=&quot;contact.php&quot; method=&quot;POST&quot;&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;legend&gt;Form&lt;/legend&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Alamat Web:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;url&quot; name=&quot;name&quot; placeholder=&quot;Masukan URL Web...&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Tanggal Lahir:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;date&quot; name=&quot;tanggal&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;label&gt;Umur:&lt;/label&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;number&quot; min=&quot;10&quot; max=&quot;90&quot; name=&quot;umur&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type=&quot;submit&quot; name=&quot;submit&quot; value=&quot;Send&quot; /&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/p&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/fieldset&gt;<br>
+                            &nbsp;&nbsp;&nbsp;&lt;/form&gt;<br>
+                            &lt;/body&gt;<br>
+                            &lt;/html&gt;
+                        </strong>
+                    </code>
+                </b>
+            </td>
+        </tr>
+    </table>
+
+    <p><b>Hasilnya :</b></p>
+
+    <form action="contact.php" method="POST">
+        <fieldset>
+        <legend>Form</legend>
+        <p>
+            <label>Alamat Web:</label>
+            <input type="url" name="name" placeholder="Masukan URL Web..." />
+        </p>
+        <p>
+            <label>Tanggal Lahir:</label>
+            <input type="date" name="tanggal" />
+        </p>
+        <p>
+            <label>Umur:</label>
+            <input type="number" min="10" max="90" name="umur" />
+        </p>
+        <p>
+            <input type="submit" name="submit" value="Send" />
+        </p>
+        </fieldset>
+    </form>
+
+    <p><b>Apabila di browser anda tidak tampil kalender seperti di atas, coba gunakan</b></p>
+    
+    <p><b>browser versi terbaru.</b></p>
+
+    <br>
+
+    <h2><p>G. Apa Selanjutnya?</p></h2>
+
+    <br>
+
+    <p><b>Apa yang kita pelajari pada tutorial ini adalah tag dan field dasar <u>dan</u></b></p>
+        
+    <p><b><u>sering digunakan</u> dalam pembuatan form.</b></p>
+
+    <p><b>Masih terdapat banyak tipe field lagi yang belum kita coba. Seperti: <code><strong>meter</strong></code>,</b></p>
+    
+    <p><b><code><strong>color</strong></code>, <code><strong>time</strong></code>, dsb.</b></p>
+
+    <p><b>Karena itu, silahkan berlatih terus...</b></p>
+
+    <br>
+
+    <p><b>Sumber Dari : </b><button><a target="_blank" href="https://www.petanikode.com/html-form/"><div class="texta"><b>www.petanikode.com - Belajar HTML #11: Membuat Form pada HTML</b></div></a></button><button style="margin-left: 599px;"><a href="Ujian Praktek PWPB.html"><div class="texta"><b>Kembali Ke Halaman Awal</b></div></a></button></p>
+    
+</body>
+</html>

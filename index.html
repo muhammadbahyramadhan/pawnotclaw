@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/index-style.css"/>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+
+    <title>Website Bahy</title>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="logo">Bahy<b>.</b></div>
+        <ul class="navItems"></ul>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/muhammad-bahy-ramadhan/" id="link-linkedin" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://youtube.com/@muhammadbahyramadhan?si=w108teft_1IuuBCk" id="link-youtube" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.instagram.com/this_is_bahy/" id="link-instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/muhammad.b.ramadhan.7921/" id="link-facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://x.com/ramadhan_bahy" id="link-x-twitter" target="_blank"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://discordapp.com/users/1113255741726408725" id="link-discord" target="_blank"><i class="fab fa-discord"></i></a>
+          <a href="https://open.spotify.com/user/31juniy74yogqmsrqaoflrv4av74?si=b9692a08fada4136" id="link-spotify" target="_blank"><i class="fab fa-spotify"></i></a>
+        </div>
+      </nav>
+
+      <div class="wrapper">
+        <div class="cols col0">
+          <span class="topline">Hello</span>
+          <h1>I'm <span class="multiText"></span></h1>
+          <p>
+            Selamat datang di Website Bahy. <br>
+            Nama saya Muhammad Bahy Ramadhan, <br> anda bisa panggil saya Bahy. <br>
+            Saya merupakan mahasiswa Telkom University Jakarta <br> dari fakultas Rekayasa Industri dan dari program studi <br> S1 Sistem Informasi.
+          </p>
+          <div class="btns">
+            <a href="cv-muhammad-bahy-ramadhan.html" target="_blank"><button><i class="fa-regular fa-file"></i> My CV</button></a>
+            <a href="https://portfoliobahy.carrd.co/" target="_blank"><button><i class="fa-solid fa-briefcase"></i> My Portfolio</button></a>
+          </div>
+        </div>
+        <div class="cols col1">
+          <div class="imgbox">
+            <img src="./images/gold-rush.png" id="splash" alt="Splash Image"/>
+            <img src="./images/the-man.png" alt="Profile Image"/>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.0.14/dist/typed.umd.js"></script>
+    <script>
+      const typed = new Typed(".multiText", {
+        strings: ["Coder", "Developer", "UI/UX Designer", "Student", "Video Editor"],
+        typeSpeed: 100,
+        backSpeed: 80,
+        backDelay: 1500,
+        loop: true,
+      });
+    </script>
+  </body>
+</html>

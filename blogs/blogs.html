@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sistem E-Book RPL Ujian Praktek PWPB</title>
+    <style>
+        * {
+            margin: 0%;
+        }
+        
+        body {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.50)), url("Library.jpg");
+            background-attachment: fixed;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .header {
+            background: white;
+        }
+
+        hr {
+            width: 99.89%;
+            height: 1px;
+            background-color: black;
+            border-color: black;
+        }
+
+        .texta {
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+        }
+
+        .dropbtn {
+            background-color: #9F8772;
+            color: white;
+            padding: 16px;
+            font-size: 16px;
+            font-family: Arial, Helvetica, sans-serif;
+            border: none;
+            border-radius: 10px;
+            min-width: 168px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #9F8772;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: left;
+            border-radius: 10px;
+            min-width: 200px;
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-align: left;
+            text-decoration: none;
+            display: block;
+            border-radius: 10px;
+        }
+
+        p {
+            color: white;
+            padding: 12px 16px;
+            text-align: left;
+            text-decoration: none;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .dropdown-content a:hover {
+            background-color: grey;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content p:hover {
+            background-color: grey;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: grey;
+        }
+
+        .slideshow-container {
+            max-width: 525px;
+            position: relative;
+            margin: auto;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 45%;
+            width: auto;
+            margin-top: -22px;
+            padding: 16px;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.6s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+        }
+
+        .next {
+            right: 0;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .prev:hover, .next:hover {
+            background-color: rgba(0,0,0,0.8);
+        }
+
+        .text {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 20px;
+            position: absolute;
+            bottom: 25px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .numbertext {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 12px;
+            padding: 8px 12px;
+            position: absolute;
+            top: 0;
+        }
+
+        .dot {
+            cursor: pointer;
+            height: 10px;
+            width: 10px;
+            margin: 0 2px;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.6s ease;
+        }
+
+        .active, .dot:hover {
+            background-color: #717171;
+        }
+
+        .fade {
+            animation-name: fade;
+            animation-duration: 1s;
+        }
+
+        @keyframes fade {
+            from {opacity: .5}
+            to {opacity: 1}
+        }
+
+        div.img {
+            border: 1px solid #ccc;
+        }
+
+        div.img:hover {
+            border: 1px solid #777;
+        }
+
+        div.img img {
+            width: 100%;
+            height: auto;
+        }
+
+        * {
+            box-sizing: content-box;
+        }
+
+        .responsive {
+            text-align: center;
+            width: 100%;
+        }
+
+        @media only screen and (max-width: 525px){
+            .responsive {
+                width: 100%;
+                margin: 6px 0;
+            }
+        }
+
+        @media only screen and (max-width: 525px){
+            .responsive {
+                width: 100%;
+            }
+        }
+
+        .clearfix:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <table border="0" cellpadding="5">
+            <tr>
+                <td>
+                    <a target="_blank" href="https://www.instagram.com/this_is_bahy/">
+                        <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Instagram.png" width="45" height="32">
+                    </a>
+                </td>
+                <td>
+                    <a target="_blank" href="https://www.instagram.com/this_is_bahy/">
+                        <div class="texta"><b>@this_is_bahy</b></div>
+                    </a>
+                </td>
+                <td>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </td>
+                <td>
+                    <a target="_blank" href="https://mail.google.com/mail/u/0/#inbox">
+                        <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Gmail.png" width="45" height="32">
+                    </a>
+                </td>
+                <td>
+                    <a target="_blank" href="https://mail.google.com/mail/u/0/#inbox">
+                        <div class="texta"><b>muhammadbahyramadhan@gmail.com</b></div>
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <hr>
+
+    <table border="0" cellpadding="10">
+        <tr>
+            <td>
+                <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Logo Sistem E-Book Ujian Praktek RPL.png" width="175" height="175" style="border-radius: 100px;">
+            </td>
+            <td style="position: absolute; margin-left: 372.5px;">
+                <b style="font-size: 20px; font-family: Arial, Helvetica, sans-serif;"><u>Mata Pelajaran PWPB</u></b>
+            </td>
+            <td align="right" style="margin-left: 945px; float: right;">
+                <div class="dropdown">
+                <button class="dropbtn"><b><u>Materi</u></b></button>
+                <div class="dropdown-content">
+                    <p><b>Bab 2 (Format Text)</b></p>
+                    <p><b>Bab 3 (Format Table)</b></p>
+                    <p><b>Bab 4 (Multimedia)</b></p>
+                    <p><b>Bab 5 (Hyperlink)</b></p>
+                    <a href="Materi E-Book - Bab 6 (Formulir).html"><b><u>Bab 6 (Formulir)</u></b></a>
+                    <p><b>Bab 7 (CSS)</b></p>
+                </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <table border="0" align="left">
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+        <table border="1" cellpadding="5" style="background-color:#704F4F; border-color:#A77979; font-size: 20px; font-family: 'Ebrima'; color:white;">
+            <td>
+                <b>23 - Muhammad Bahy Ramadhan (XI Tel 08)</b>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+          <div class="numbertext"><b>1 / 5</b></div>
+          <div class="responsive">
+          <div class="img">
+          <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Orang Melakukan Programming.jpg" style="width: 100%;">
+          <div class="text"><b>E-Book<br>RPL</b></div>
+          </div>
+        </div>
+    </div>
+
+      
+        <div class="mySlides fade">
+          <div class="numbertext"><b>2 / 5</b></div>
+          <div class="responsive">
+          <div class="img">
+          <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Coding Dengan Lebih Dari Satu Bahasa Pemrograman.png" style="width: 100%;">
+          <div class="text"><b>Jurusan<br>Rekayasa Perangkat Lunak</b></div>
+        </div>
+      </div>
+    </div>
+      
+        <div class="mySlides fade">
+          <div class="numbertext"><b>3 / 5</b></div>
+          <div class="responsive">
+          <div class="img">
+          <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Coding.png" style="width: 100%;">
+          <div class="text"><b>SMK<br>Telkom Jakarta</b></div>
+        </div>
+      </div>
+    </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"><b>4 / 5</b></div>
+          <div class="responsive">
+          <div class="img">
+          <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Coding Dengan Laptop Dan Handphone.png" style="width: 100%;">
+          <div class="text"><b>Muhammad Bahy Ramadhan<br>Nomor Absen 23</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mySlides fade">
+        <div class="numbertext"><b>5 / 5</b></div>
+        <div class="responsive">
+        <div class="img">
+        <img src="C:\Users\alwaqiah\Downloads\Ujian Praktek PWPB\Coding Dengan Handphone Dan Laptop.png" style="width: 100%;">
+        <div class="text"><b>Kelas<br>XI Tel 08</b></div>
+      </div>
+    </div>
+  </div>
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      </div>
+  
+      <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+      </div>
+    
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+// Next/previous controls
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+// Thumbnail image controls
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+}
+</script>
+</body>
+</html>

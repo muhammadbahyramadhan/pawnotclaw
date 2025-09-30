@@ -1,0 +1,269 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900;&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-image: url('../images/home.jpg');
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(5px);
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  height: 80px;
+  line-height: 80px;
+  z-index: 9999;
+}
+
+.logo {
+  display: flex;
+  font-size: 40px;
+  font-weight: 800;
+  background: linear-gradient(180deg, #45474B, #686D76, #858694);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 3px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+b {
+  font-size: 70px;
+  background: linear-gradient(30deg, #FF8A08, #FFB200, #F3C623);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navItems {
+  display: flex;
+}
+
+.navItems li {
+  list-style: none;
+  margin: 0 15px;
+}
+
+.navItems li a {
+  font-size: 25px;
+  color: #45474B;
+  letter-spacing: 3px;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+.navItems li a:hover {
+  background: linear-gradient(0deg, #FF8A08, #FFB200, #F3C623);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.links a {
+  font-size: 30px;
+  color: #45474B;
+  margin: 25px 10px;
+}
+
+#link-linkedin:hover {
+  color: #0077B5;
+}
+
+#link-youtube:hover {
+  color: #FF0000;
+}
+
+#link-instagram:hover {
+  background: linear-gradient(180deg, #833AB4, #FD1D1D, #FDCB58);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#link-facebook:hover {
+  color: #1877F2;
+}
+
+#link-x-twitter:hover {
+  color: #000000;
+}
+
+#link-discord:hover {
+  color: #7289DA;
+}
+
+#link-spotify:hover {
+  color: #1DB954;
+}
+
+.wrapper {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  padding: 0 10%;
+  overflow: hidden;
+}
+
+.wrapper::before {
+  position: absolute;
+  content: " ";
+  height: 600px;
+  width: 600px;
+  border-radius: 50%;
+  left: -10%;
+  top: 40%;
+  background: linear-gradient(30deg, #45474B, #686D76, #858694);
+  animation: object1 6s linear infinite;
+}
+
+@keyframes object1 {
+  50% {
+    left: -13%;
+    top: 41%;
+  }
+}
+
+.cols {
+  width: 50%;
+}
+
+.col0 {
+  width: 60%;
+  z-index: 5;
+}
+
+.topline {
+  display: block;
+  position: relative;
+  font-size: 40px;
+  letter-spacing: 5px;
+  background: linear-gradient(180deg, #000000, #131010, #1D1616);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.topline::after {
+  position: absolute;
+  content: " ";
+  height: 4px;
+  width: 45px;
+  bottom: 10px;
+  background: linear-gradient(270deg, #FFB200, #F3C623);
+  background-color: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h1 {
+  display: block;
+  font-size: 3em;
+  font-weight: 900;
+  background: linear-gradient(0deg, #000000, #131010, #1D1616);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.multiText {
+  background: linear-gradient(0deg, #FF8A08, #FFB200, #F3C623);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: capitalize;
+}
+
+p {
+  display: block;
+  width: 90%;
+  font-size: 1.2em;
+  background: linear-gradient(180deg, #000000, #131010, #1D1616);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btns {
+  width: 100%;
+  position: relative;
+  left: 125px;
+}
+
+button {
+  outline: none;
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: 400;
+  background-color: #3d535f;
+  padding: 8px 14px;
+  margin: 40px 5px;
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  box-shadow: 0 15px 10px rgba(0, 0, 0, 0.4);
+}
+
+a button {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+button:hover {
+  background: linear-gradient(30deg, #FF8A08, #FFB200, #F3C623);
+  background-color: text;
+}
+
+a button:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.imgbox {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.imgbox img {
+  scale: 1.1;
+  position: relative;
+  height: 100%;
+  width: calc(130% - 80px);
+  top: -10px;
+  right: 40px;
+  animation: animateUser 2s linear infinite;
+}
+
+@keyframes animateUser {
+  50% {
+    right: 38px;
+    top: -5px;
+  }
+}
+
+.imgbox #splash {
+  scale: 0.9;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-35deg);
+  width: 160%;
+  filter: saturate(200%);
+  animation: animate 4s linear infinite;
+}
+
+@keyframes animate {
+  50% {
+    right: 49%;
+    top: 51%;
+    width: 155%;
+  }
+}
